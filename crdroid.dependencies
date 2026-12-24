@@ -1,0 +1,22 @@
+[
+  {
+    "repository": "yahyakhan0/android_kernel_motorola_sm7435",
+    "target_path": "kernel/motorola/sm7435",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "yahyakhan0/android_kernel_motorola_sm7435-modules",
+    "target_path": "kernel/motorola/sm7435-modules",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "yahyakhan0/android_kernel_motorola_sm7435-devicetrees",
+    "target_path": "kernel/motorola/sm7435-devicetrees",
+    "branch": "lineage-24.0"
+  },
+  {
+    "repository": "yahyakhan0/android_hardware_motorola",
+    "target_path": "hardware/motorola",
+    "branch": "lineage-24.0"
+  }
+]
